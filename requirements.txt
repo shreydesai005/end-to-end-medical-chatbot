@@ -12,5 +12,3 @@ langchain-community==0.3.26
 
 
 
-pine cone api
-pcsk_52jRug_NVaKsvps8pJucsyP8Hz6NatUba5nd6an1TydJ7x9pxfv8rGpFz6SLqZ8um8dkeK
